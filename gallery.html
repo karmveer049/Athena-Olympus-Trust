@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Athena Olympus Trust</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f5f5f5; color: #333; }
+
+    .navbar { display: flex; align-items: center; background-color: #2b1f16; padding: 10px 20px; color: white; }
+    .navbar img { height: 50px; margin-right: 15px; }
+    .navbar h1 { font-family: 'Playfair Display', serif; font-size: 28px; text-transform: uppercase; margin: 0; margin-right: auto; }
+    .navbar a { color: white; text-decoration: none; margin: 0 15px; position: relative; }
+    .dropdown { position: relative; display: inline-block; }
+    .dropdown-content { display: none; position: absolute; background-color: #333; min-width: 160px; z-index: 1; }
+    .dropdown-content a { display: block; padding: 10px; color: white; }
+    .dropdown:hover .dropdown-content { display: block; }
+
+    main { padding: 40px 20px; max-width: 1200px; margin: auto; }
+    .event-header { text-align: center; margin-bottom: 30px; }
+    .event-header p { font-size: 18px; margin-top: 10px; color: #555; }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin-top: 30px; }
+    .gallery img, .gallery video { width: 100%;
+  aspect-ratio: 4 / 3; /* ensures all images have the same height-to-width ratio */
+  object-fit: cover;   /* crops image to fit the ratio without stretching */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .gallery img:hover, .gallery video:hover { transform: scale(1.05); box-shadow: 0 6px 15px rgba(0,0,0,0.3); }
+
+    .lightbox { display: none; position: fixed; z-index: 10000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); justify-content: center; align-items: center; }
+    .lightbox img, .lightbox video { max-width: 90%; max-height: 80%; border-radius: 12px; }
+    .lightbox:target { display: flex; }
+
+    .footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; background-color: #2b1f16; color: white; padding: 20px; font-size: 14px; }
+    .footer a { color: white; text-decoration: none; margin: 5px 10px; }
+    .footer .footer-section { flex: 1 1 200px; margin-bottom: 15px; }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <img src="images/logo.png" alt="Logo">
+    <h1>Athena Olympus Trust</h1>
+    <a href="index.html">Home</a>
+    <div class="dropdown">
+      <a href="#">About</a>
+      <div class="dropdown-content">
+        <a href="history.html">History</a>
+        <a href="trustees.html">Board of Trustees</a>
+        <a href="overview.html">Overview</a>
+      </div>
+    </div>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="event.html">Event</a>
+  </div>
+
+  <main>
+    <div class="event-header">
+      <p>Organized by <b>Mr. Dinesh Prasad Yadav</b>, Our gallery showcases the memorable moments and highlights from our journey. Each media item captures the spirit of togetherness, dedication, and the vibrant energy of our community. From cultural celebrations and sporting events to special gatherings and achievements, these snapshots and videos tell the story of our shared experiences. We invite you to explore the gallery and relive the joy, enthusiasm, and inspiration that define our events.</p>
+    </div>
+
+    <div class="gallery">
+      <a href="#img1"><img src="images/1.jpg" alt="Event Photo 1"></a>
+      <a href="#img2"><img src="images/2.jpg" alt="Event Photo 2"></a>
+      <a href="#img3"><img src="images/3.jpg" alt="Event Photo 3"></a>
+      <a href="#img4"><img src="images/4.jpg" alt="Event Photo 4"></a>
+      <a href="#img5"><img src="images/5.jpg" alt="Event Photo 5"></a>
+      <a href="#img6"><img src="images/6.jpg" alt="Event Photo 6"></a>
+      <a href="#img7"><img src="images/7.jpg" alt="Event Photo 7"></a>
+      <a href="#img8"><img src="images/8.jpg" alt="Event Photo 8"></a>
+      <a href="#img9"><img src="images/9.jpg" alt="Event Photo 9"></a>
+      <a href="#img10"><img src="images/10.jpg" alt="Event Photo 10"></a>
+      <a href="#img11"><img src="images/11.jpg" alt="Event Photo 11"></a>
+      <a href="#img12"><img src="images/12.jpg" alt="Event Photo 12"></a>
+      <a href="#img13"><img src="images/13.jpg" alt="Event Photo 13"></a>
+      <a href="#img14"><img src="images/14.jpg" alt="Event Photo 14"></a>
+      <a href="#img15"><img src="images/15.jpg" alt="Event Photo 15"></a>
+      <a href="#img16"><img src="images/16.jpg" alt="Event Photo 16"></a>
+      <a href="#img17"><img src="images/17.jpg" alt="Event Photo 17"></a>
+      <a href="#img18"><img src="images/18.jpg" alt="Event Photo 18"></a>
+      <a href="#img19"><img src="images/19.jpg" alt="Event Photo 19"></a>
+      <a href="#img20"><img src="images/20.jpg" alt="Event Photo 20"></a>
+      <a href="#img21"><img src="images/21.jpg" alt="Event Photo 21"></a>
+      <a href="#img22"><img src="images/22.jpg" alt="Event Photo 22"></a>
+      <a href="#img23"><img src="images/23.jpg" alt="Event Photo 23"></a>
+      <a href="#img24"><img src="images/24.jpg" alt="Event Photo 24"></a>
+      <a href="#img25"><img src="images/25.jpg" alt="Event Photo 25"></a>
+      <a href="#img26"><img src="images/26.jpg" alt="Event Photo 26"></a>
+      <a href="#img27"><img src="images/27.jpg" alt="Event Photo 27"></a>
+      <a href="#img28"><img src="images/28.jpg" alt="Event Photo 28"></a>
+      <a href="#img29"><img src="images/29.jpg" alt="Event Photo 29"></a>
+      <a href="#img30"><img src="images/30.jpg" alt="Event Photo 30"></a>
+      <a href="#img31"><img src="images/31.jpg" alt="Event Photo 31"></a>
+      <a href="#img32"><img src="images/32.jpg" alt="Event Photo 32"></a>
+      <a href="#img33"><img src="images/33.jpg" alt="Event Photo 33"></a>
+      <a href="#img34"><img src="images/34.jpg" alt="Event Photo 34"></a>
+      <a href="#img35"><img src="images/35.jpg" alt="Event Photo 35"></a>
+      <a href="#img36"><img src="images/36.jpg" alt="Event Photo 36"></a>
+      <a href="#img37"><img src="images/37.jpg" alt="Event Photo 37"></a>
+      <a href="#v1"><video controls src="images/v1.mp4"></video></a>
+      <a href="#v2"><video controls src="images/v2.mp4"></video></a>
+      <a href="#v3"><video controls src="images/v3.mp4"></video></a>
+      <a href="#v4"><video controls src="images/v4.mp4"></video></a>
+    </div>
+
+    <!-- Lightbox for Each Image -->
+    <div id="img1" class="lightbox"><a href="#"><img src="images/1.jpg"></a></div>
+    <div id="img2" class="lightbox"><a href="#"><img src="images/2.jpg"></a></div>
+    <div id="img3" class="lightbox"><a href="#"><img src="images/3.jpg"></a></div>
+    <div id="img4" class="lightbox"><a href="#"><img src="images/4.jpg"></a></div>
+    <div id="img5" class="lightbox"><a href="#"><img src="images/5.jpg"></a></div>
+    <div id="img6" class="lightbox"><a href="#"><img src="images/6.jpg"></a></div>
+    <div id="img7" class="lightbox"><a href="#"><img src="images/7.jpg"></a></div>
+    <div id="img8" class="lightbox"><a href="#"><img src="images/8.jpg"></a></div>
+    <div id="img9" class="lightbox"><a href="#"><img src="images/9.jpg"></a></div>
+    <div id="img10" class="lightbox"><a href="#"><img src="images/10.jpg"></a></div>
+    <div id="img11" class="lightbox"><a href="#"><img src="images/11.jpg"></a></div>
+    <div id="img12" class="lightbox"><a href="#"><img src="images/12.jpg"></a></div>
+    <div id="img13" class="lightbox"><a href="#"><img src="images/13.jpg"></a></div>
+    <div id="img14" class="lightbox"><a href="#"><img src="images/14.jpg"></a></div>
+    <div id="img15" class="lightbox"><a href="#"><img src="images/15.jpg"></a></div>
+    <div id="img16" class="lightbox"><a href="#"><img src="images/16.jpg"></a></div>
+    <div id="img17" class="lightbox"><a href="#"><img src="images/17.jpg"></a></div>
+    <div id="img18" class="lightbox"><a href="#"><img src="images/18.jpg"></a></div>
+    <div id="img19" class="lightbox"><a href="#"><img src="images/19.jpg"></a></div>
+    <div id="img20" class="lightbox"><a href="#"><img src="images/20.jpg"></a></div>
+    <div id="img21" class="lightbox"><a href="#"><img src="images/21.jpg"></a></div>
+    <div id="img22" class="lightbox"><a href="#"><img src="images/22.jpg"></a></div>
+    <div id="img23" class="lightbox"><a href="#"><img src="images/23.jpg"></a></div>
+    <div id="img24" class="lightbox"><a href="#"><img src="images/24.jpg"></a></div>
+    <div id="img25" class="lightbox"><a href="#"><img src="images/25.jpg"></a></div>
+    <div id="img26" class="lightbox"><a href="#"><img src="images/26.jpg"></a></div>
+    <div id="img27" class="lightbox"><a href="#"><img src="images/27.jpg"></a></div>
+    <div id="img28" class="lightbox"><a href="#"><img src="images/28.jpg"></a></div>
+    <div id="img29" class="lightbox"><a href="#"><img src="images/29.jpg"></a></div>
+    <div id="img30" class="lightbox"><a href="#"><img src="images/30.jpg"></a></div>
+    <div id="img31" class="lightbox"><a href="#"><img src="images/31.jpg"></a></div>
+    <div id="img32" class="lightbox"><a href="#"><img src="images/32.jpg"></a></div>
+    <div id="img33" class="lightbox"><a href="#"><img src="images/33.jpg"></a></div>
+    <div id="img34" class="lightbox"><a href="#"><img src="images/34.jpg"></a></div>
+    <div id="img35" class="lightbox"><a href="#"><img src="images/35.jpg"></a></div>
+    <div id="img36" class="lightbox"><a href="#"><img src="images/36.jpg"></a></div>
+    <div id="img37" class="lightbox"><a href="#"><img src="images/37.jpg"></a></div>
+    <div id="v1" class="lightbox"><a href="#"><video controls src="images/v1.mp4"></video></a></div>
+    <div id="v2" class="lightbox"><a href="#"><video controls src="images/v2.mp4"></video></a></div>
+    <div id="v3" class="lightbox"><a href="#"><video controls src="images/v3.mp4"></video></a></div>
+    <div id="v4" class="lightbox"><a href="#"><video controls src="images/v4.mp4"></video></a></div>
+  </main>
+
+  <div class="footer">
+    <div class="footer-section">
+      <h3>Contact Us</h3>
+       <p>Athena Olympus Trust<br>Baniya Patti, Kajha<br>Purnia, Bihar - 854304<br>Email: athenaolympusassociationtrust@gmail.com<br>Phone: +91 +91 79038 36061</p>
+</div>
+     <div class="footer-section">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="history.html">History</a><br>
+      <a href="trustees.html">Board of Trustees</a><br>
+      <a href="overview.html">Overview</a><br>
+      <a href="gallery.html">Gallery</a><br>
+      <a href="event.html">Event</a><br>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+    <div class="footer-section">
+      <p>&copy;  Athena Olympus Trust. All Rights Reserved.</p>
+    </div>
+  </div>
+</body>
+</html>

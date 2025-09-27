@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athena Olympus Trust</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      display: flex;
+      align-items: center;
+      background-color: #2b1f16;
+      padding: 10px 20px;
+      color: white;
+    }
+    .navbar img {
+      height: 50px;
+      margin-right: 15px;
+    }
+    .navbar h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      text-transform: uppercase;
+      margin: 0;
+      margin-right: auto;
+    }
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      position: relative;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #333;
+      min-width: 160px;
+      z-index: 1;
+    }
+    .dropdown-content a {
+      display: block;
+      padding: 10px;
+      color: white;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    .slider-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 100%;
+      transition: left 1s ease-in-out;
+    }
+    .slide.active {
+      left: 0;
+    }
+    .slide.prev-slide {
+      left: -100%;
+    }
+    .slider-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .prev, .next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0,0,0,0.5);
+      border: none;
+      color: white;
+      font-size: 30px;
+      padding: 10px;
+      cursor: pointer;
+      z-index: 10;
+    }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    .info-section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+    .info-text {
+      flex: 1 1 500px;
+    }
+    .info-text h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    .info-text p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .info-images {
+      flex: 1 1 400px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .info-images img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    /* Footer styles same as navbar */
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      background-color: #2b1f16;
+      color: white;
+      padding: 20px;
+      font-size: 14px;
+    }
+    .footer a {
+      color: white;
+      text-decoration: none;
+      margin: 5px 10px;
+    }
+    .footer .footer-section {
+      flex: 1 1 200px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <img src="images/logo.png" alt="Logo">
+    <h1>Athena Olympus Trust</h1>
+    <a href="index.html">Home</a>
+    <div class="dropdown">
+      <a href="#">About</a>
+      <div class="dropdown-content">
+        <a href="history.html">History</a>
+        <a href="trustees.html">Board of Trustee</a>
+        <a href="overview.html">Overview</a>
+      </div>
+    </div>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="event.html">Event</a>
+  </div>
+
+  <div class="slider-container">
+    <div class="slide active">
+      <img src="images/ban1.jpg" alt="Banner 1">
+    </div>
+    <div class="slide">
+      <img src="images/ban2.jpg" alt="Banner 2">
+    </div>
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+
+  <div class="info-section">
+    <div class="info-text">
+      <h2>About Athena Olympus Trust</h2>
+      <p>The Athena Olympus Trust is committed to promoting educational and social welfare initiatives. Our aim is to empower communities and create sustainable development programs that positively impact society.</p>
+      <h2>History</h2>
+      <p>Founded in 2005, the Trust has actively engaged in various charitable activities and collaborations to enhance education, health, and community services across the region.</p>
+    </div>
+    <div class="info-images">
+      <img src="images/ss1.jpg" alt="Gallery Screenshot 1">
+      <img src="images/ss2.jpg" alt="Gallery Screenshot 2">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="footer-section">
+      <h3>Contact Us</h3>
+      <p>Athena Olympus Trust<br>Baniya Patti, Kajha<br>Purnia, Bihar - 854304<br>Email: athenaolympusassociationtrust@gmail.com<br>Phone: +91 +91 79038 36061</p>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="history.html">History</a><br>
+      <a href="trustees.html">Board of Trustee</a><br>
+      <a href="overview.html">Overview</a><br>
+      <a href="gallery.html">Gallery</a><br>
+      <a href="contact.html">Contact</a><br>
+      <a href="event.html">Event</a>
+    </div>
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+    <div class="footer-section">
+      <p>&copy; Athena Olympus Trust. All Rights Reserved.</p>
+    </div>
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove('active', 'prev-slide');
+        if (i === currentSlide) {
+          slide.classList.add('prev-slide');
+        }
+        if (i === index) {
+          slide.classList.add('active');
+        }
+      });
+      currentSlide = index;
+    }
+
+    document.querySelector('.next').addEventListener('click', () => {
+      const nextIndex = (currentSlide + 1) % slides.length;
+      showSlide(nextIndex);
+    });
+
+    document.querySelector('.prev').addEventListener('click', () => {
+      const prevIndex = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(prevIndex);
+    });
+
+    setInterval(() => {
+      const nextIndex = (currentSlide + 1) % slides.length;
+      showSlide(nextIndex);
+    }, 4000);
+  </script>
+</body>
+</html>
